@@ -1,0 +1,61 @@
+{
+  "name": "@ntkrnl64/griffel-vue",
+  "description": "Vue 3 adapter for @griffel/core CSS-in-JS engine. Provides composables (useStyles, useResetStyles) and a plugin for Vue applications using Griffel's atomic CSS-in-JS.",
+  "version": "1.0.0",
+  "license": "GPL-3.0",
+  "type": "module",
+  "author": "ntkrnl64",
+  "homepage": "https://github.com/ntkrnl64/griffel-vue",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ntkrnl64/griffel-vue.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ntkrnl64/griffel-vue/issues"
+  },
+  "keywords": [
+    "griffel",
+    "vue",
+    "vue3",
+    "css-in-js",
+    "atomic-css",
+    "styling",
+    "fluent-ui",
+    "makeStyles"
+  ],
+  "main": "./dist/griffel-vue.js",
+  "module": "./dist/griffel-vue.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/griffel-vue.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./ssr": {
+      "import": "./dist/ssr.js",
+      "types": "./dist/ssr/index.d.ts"
+    }
+  },
+  "files": ["dist", "LICENSE", "README.md", "THIRD_PARTY_LICENSES"],
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build && vue-tsc --emitDeclarationOnly",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@griffel/core": "^1.18.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "vue": "^3.5.30",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.1",
+    "vue-tsc": "^3.2.5",
+    "@vitejs/plugin-vue": "^6.0.5"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
